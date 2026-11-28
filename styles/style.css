@@ -16,8 +16,15 @@
   font-style: normal;
   font-display: swap;
 }
+html {
+  background-color: #111111;
+}
 body {
   background-color: #111111;
   max-width: 1440px;
-  height: 1998px;
+  margin: 0 auto;
+  overflow-x: hidden;
+}
+img {
+  max-width: 100%;
 }

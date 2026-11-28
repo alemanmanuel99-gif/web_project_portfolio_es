@@ -1,6 +1,7 @@
 .profile__container {
   display: flex;
   justify-content: space-between;
+  gap: 40px;
   padding: 40px 120px 100px 120px;
 }
 .elipse-luz__profile {
@@ -17,6 +18,7 @@
   width: 387px;
   height: 500px;
   margin-right: 0;
+  flex-shrink: 0;
 }
 .profile__title {
   font-family: "Archivo Black";
@@ -43,8 +45,7 @@
   font-size: 18px;
   font-style: normal;
   color: #ffffff;
-  width: 793px;
-  height: 150px;
+  max-width: 793px;
   margin-bottom: 30px;
 }
 .profile__links {

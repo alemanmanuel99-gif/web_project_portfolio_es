@@ -28,7 +28,7 @@
   flex-wrap: wrap;
 }
 .project-card {
-  height: 670px;
+  min-height: 670px;
   width: 590px;
   background-color: #1c1c1c;
 }
@@ -85,5 +85,21 @@
   margin-top: 180px;
 }
 .project-card__png {
-  aspect-ratio: 16:9;
+  width: 100%;
+  aspect-ratio: 590 / 330;
+  object-fit: cover;
+  object-position: top;
+}
+.project-card__stack {
+  font-family: "Open Sans";
+  font-size: 14px;
+  font-weight: 600;
+  color: #6d6dff;
+  margin-top: -8px;
+  margin-bottom: 16px;
+}
+@media screen and (max-width: 768px) {
+  .project-card {
+    min-height: 0;
+  }
 }
