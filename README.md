@@ -1,28 +1,40 @@
-# Portafolio
+# Developer Portfolio — Juan Manuel Alemán
 
-## Nombre del Proyecto
+Personal portfolio that presents my profile as a frontend web developer, my tech stack and my featured projects.
 
-Portafolio Personal de Desarrollador
+**Live demo:** https://alemanmanuel99-gif.github.io/web_project_portfolio_es/
 
-## Descripción del Proyecto y Funcionalidad
+## Features
 
-Es un sitio web personal que presenta tu perfil profesional como desarrollador web. El portafolio incluye:
+- Introduction section with photo, role and links to my CV, GitHub and contact
+- Skills and tools section
+- Featured projects with screenshot, tech stack, description, live demo and code links:
+  - **Moto Garage** — full-stack app (React, TypeScript, Node.js, Express, MongoDB, JWT)
+  - **Veterinaria Jardines** — live website for a real client
+- Contact section with social links
+- Responsive layout (desktop, tablet and mobile) with a centered container up to 1440px
 
-Sección de presentación personal con foto y descripción
-Galería de proyectos realizados
-Información de contacto y habilidades técnicas
-Diseño completamente responsivo que se adapta a móviles, tablets y escritorio
-Navegación intuitiva y experiencia de usuario optimizada
-Tecnologías y Técnicas Utilizadas
-HTML5 semántico para estructura del contenido
-CSS3 avanzado con técnicas de diseño responsivo
-Unidades relativas (rem, %, vw/vh) y función calc()
-Media queries para adaptación a diferentes dispositivos
-Flexbox y Grid para layouts modernos
-Trabajo con Figma para interpretar especificaciones de diseño profesionales
-Herramientas de depuración (Device Toolbar de Chrome)
-Técnicas de IA para acelerar el desarrollo y comprensión del código
+## Tech stack
 
-## Enlace a GitHub Pages
+- Semantic HTML5
+- CSS3 with BEM naming, Flexbox and media queries (one stylesheet per block, imported from `index.css`)
+- Self-hosted fonts (Open Sans, Archivo Black)
+- Deployed with GitHub Pages
 
-https://alemanmanuel99-gif.github.io/web_project_portfolio_es/
+## Project structure
+
+```
+├── index.html
+├── styles/   # index.css + one file per block (header, tools, projects, footer, mediaquery)
+├── images/
+└── fonts/
+```
+
+## Run locally
+
+No build step needed: open `index.html` in your browser, or use the Live Server extension in VS Code.
+
+## Author
+
+**Juan Manuel Alemán** — Frontend Web Developer
+[GitHub](https://github.com/alemanmanuel99-gif) · [LinkedIn](https://www.linkedin.com/in/juan-manuel-aleman-mu%C3%B1oz-b981a3283/)
